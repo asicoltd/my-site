@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asif Hasan | AI &amp; Systems Researcher — Bangladesh</title>
+  <link rel="canonical" href="https://www.asif.info.bd/">
+  <link rel="icon" type="image/png" href="../favicon.png">
+
+  <!-- Primary SEO -->
+  <meta name="description" content="Asif Hasan — AI &amp; Systems Researcher at East West University, Dhaka, Bangladesh. Spatio-temporal graph neural networks, delay-tolerant networking, and quantitative models. Author of 3 Springer peer-reviewed publications.">
+  <meta name="keywords" content="Asif Hasan, AI Engineer Bangladesh, Machine Learning Researcher, Deep Learning, Delay-Tolerant Networking, East West University, Quant Trading, Blockchain, S21NEO, Dhaka">
+  <meta name="author" content="Asif Hasan">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Asif Hasan | AI &amp; Systems Researcher — Bangladesh">
+  <meta property="og:description" content="AI &amp; Systems Researcher at East West University, Dhaka. Deep learning, delay-tolerant networking, and quantitative finance models. Author of 3 Springer publications.">
+  <meta property="og:url" content="https://www.asif.info.bd/">
+  <meta property="og:image" content="../profile.jpg">
+  <meta property="og:site_name" content="Asif Hasan">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Asif Hasan",
+    "alternateName": ["Asicoltd", "Asico"],
+    "url": "https://www.asif.info.bd/",
+    "image": "../profile.jpg",
+    "sameAs": [
+      "https://github.com/asicoltd",
+      "https://www.linkedin.com/in/asif-hasan-099/",
+      "https://scholar.google.com/citations?user=IxoDIJYAAAAJ",
+      "https://www.kaggle.com/asicoltd",
+      "https://huggingface.co/asicoltd"
+    ],
+    "jobTitle": [
+      "AI & Systems Researcher",
+      "AI Engineer",
+      "Developer"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "East West University",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      }
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;300;400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Syne:wght@400;700;800&family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── 3D GALAXY BACKGROUND CANVAS ── -->
+  <div id="bg-canvas-container" aria-hidden="true">
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <!-- ── SPLASH ── -->
+  <div id="splash" aria-hidden="true">
+    <div class="splash-logo-wrap">
+      <svg viewBox="0 0 560 288" xmlns="http://www.w3.org/2000/svg">
+        <rect x="73.6" y="144" class="rect-fill" width="86.47" height="144.12"/>
+        <rect x="177.37" y="-0.12" class="rect-fill" width="86.47" height="288.24"/>
+        <polygon class="poly-stroke" points="311.71,174.57 486.4,-0.12 364.11,-0.12 281.13,82.86 281.13,205.14"/>
+        <polygon class="poly-stroke" points="293.36,217.37 364.11,288.12 486.4,288.12 354.51,156.23"/>
+      </svg>
+      <span class="splash-loading-text">Loading</span>
+    </div>
+  </div>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo" aria-label="Asif Hasan">
+      <svg viewBox="0 0 560 288" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="73.6" y="144" class="rect-fill" width="86.47" height="144.12"/>
+        <rect x="177.37" y="-0.12" class="rect-fill" width="86.47" height="288.24"/>
+        <polygon class="poly-stroke" points="311.71,174.57 486.4,-0.12 364.11,-0.12 281.13,82.86 281.13,205.14"/>
+        <polygon class="poly-stroke" points="293.36,217.37 364.11,288.12 486.4,288.12 354.51,156.23"/>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#research" class="nav-link">Research</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#recognition" class="nav-link">Recognition</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="https://www.linkedin.com/in/asif-hasan-099/" target="_blank" rel="noopener" class="nav-github" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+    <a href="https://github.com/asicoltd" target="_blank" rel="noopener" class="nav-github" aria-label="GitHub">
+      <i class="fa-brands fa-github"></i>
+    </a>
+    <button class="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-label">PORTFOLIO</span>
+        <h1 class="hero-name"><span class="name-heavy">ASIF</span><span class="name-thin">HASAN</span></h1>
+        <p class="hero-role">AI &amp; Systems Researcher&nbsp;&nbsp;·&nbsp;&nbsp;Engineer&nbsp;&nbsp;·&nbsp;&nbsp;Developer</p>
+        <p class="hero-bio">Driven by a passion to innovate in AI, ML, and Blockchain technologies. Focused on deep neural networks, reinforcement learning trading systems, and delay-tolerant network protocols. Author of 3 Springer peer-reviewed publications.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="fa-solid fa-location-dot"></i> Dhaka, Bangladesh</span>
+          <span><i class="fa-solid fa-graduation-cap"></i> East West University</span>
+          <span><i class="fa-solid fa-broadcast-tower"></i> Call Sign: S21NEO</span>
+        </div>
+      </div>
+      <div class="hero-portrait-wrap">
+        <div class="hero-portrait-frame">
+          <img src="../profile.jpg" alt="Md. Asif Hasan" class="hero-portrait-img">
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fa-solid fa-arrow-down"></i>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">01 / ABOUT</span>
+        <h2>About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="../profile.jpg" alt="Md. Asif Hasan">
+        </div>
+        <div class="about-bio">
+          <p>I am an Artificial Intelligence enthusiast and systems researcher focused on building intelligent systems that solve real-world problems. My interests include <strong>Machine Learning, Deep Learning, Reinforcement Learning, Computer Vision, NLP, Distributed AI, and Blockchain-based systems</strong>.</p>
+          <p>My work combines theoretical exploration with empirical engineering. I have authored and presented three peer-reviewed research papers published in Springer LNNS proceedings, focusing on deep learning for pediatric disease detection, endoscopic image classification, and agricultural YOLO vision.</p>
+          <p>Beyond computer science, I am a licensed Amateur Radio Operator (Call Sign: S21NEO), university-level debate champion, Senior Rover Mate in the Bangladesh Scouts, and an active marathon runner.</p>
+        </div>
+      </div>
+
+      <div class="education">
+        <div class="edu-heading">Education</div>
+        <div class="edu-list">
+          <div class="edu-item">
+            <div class="edu-year">Dec 2024 – Oct 2026</div>
+            <div class="edu-details">
+              <div class="edu-degree">Master of Science in Computer Science &amp; Engineering</div>
+              <div class="edu-school">East West University, Dhaka, Bangladesh</div>
+              <div class="edu-note">CGPA: 3.56 / 4.00 · M.Sc. Thesis: Momentum-Contrastive Spatio-Temporal Graph Attention Networks for IoT Intrusion Detection (MC-STGAT-IDS) · Supervisor: Dr. Ahmed Wasif Reza</div>
+            </div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-year">Jan 2020 – Dec 2024</div>
+            <div class="edu-details">
+              <div class="edu-degree">Bachelor of Science in Computer Science &amp; Engineering</div>
+              <div class="edu-school">East West University, Dhaka, Bangladesh</div>
+              <div class="edu-note">CGPA: 3.08 / 4.00 · Undergraduate Thesis: Delay Tolerant Network (DTN) Routing Optimization with Machine Learning · Relevant coursework: AI, Machine Learning, Operating Systems, Algorithms, Cryptography</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">02 / WORK</span>
+        <h2>Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-period">Nov 2025 – Jun 2026</div>
+            <div class="tl-company">Financial Reporting Council (FRC), Ministry of Finance</div>
+            <div class="tl-location">Dhaka, Bangladesh</div>
+          </div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-right">
+            <div class="tl-role">AI Intern (AI Engineering &amp; Systems)</div>
+            <ul class="tl-bullets">
+              <li>Engineered end-to-end open-source LLM compliance analysis workflows for automated auditing of corporate disclosures against statutory IFRS/IAS benchmarks</li>
+              <li>Designed production multi-stage RAG pipelines integrating PaddleOCR for multi-page financial filings, dense vector embeddings (FAISS), and LLM reasoning</li>
+              <li>Optimized 4-bit and 8-bit quantized models (AWQ, GGUF via llama.cpp) for DeepSeek-R1 and Qwen2.5 on GPU memory-constrained servers</li>
+              <li>Implemented structured prompt templates producing 100% schema-validated JSON outputs, eliminating hallucinations across 500+ corporate filings</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">PaddleOCR</span><span class="tag">llama.cpp</span><span class="tag">FAISS</span><span class="tag">Quantization</span><span class="tag">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-period">Dec 2024 – Present</div>
+            <div class="tl-company">East West University</div>
+            <div class="tl-location">Dhaka, Bangladesh</div>
+          </div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-right">
+            <div class="tl-role">Graduate AI Researcher</div>
+            <ul class="tl-bullets">
+              <li>M.Sc. Thesis research: Momentum-Contrastive Spatio-Temporal Graph Attention Networks for IoT Intrusion Detection (MC-STGAT-IDS) under Dr. Ahmed Wasif Reza</li>
+              <li>Authored 3 peer-reviewed research papers published by Springer Nature in deep neural network classification</li>
+              <li>Researched Delay-Tolerant Networking (DTN) protocols on the ONE simulator to optimize emergency post-disaster communication</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">PyTorch Geometric</span><span class="tag">Dynamic TGNNs</span><span class="tag">MoCo v2</span><span class="tag">ONE Simulator</span><span class="tag">Springer</span><span class="tag">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-period">2019 – Present</div>
+            <div class="tl-company">Samatat Open Scout Group &amp; Community</div>
+            <div class="tl-location">Dhaka, Bangladesh</div>
+          </div>
+          <div class="tl-connector"><div class="tl-dot"></div></div>
+          <div class="tl-right">
+            <div class="tl-role">Senior Rover Mate &amp; Technical Instructor</div>
+            <ul class="tl-bullets">
+              <li>Awarded the Messenger of Peace Ring Badge by WOSM and the National Service Award for extensive community leadership</li>
+              <li>Developed custom cryptographic search utilities and D3.js vector map generators used in national scouting orienteering competitions</li>
+              <li>Conducted nationwide youth workshops in Time Management, Leadership Development, and Mental Health</li>
+            </ul>
+            <div class="tl-tags">
+              <span class="tag">Leadership</span><span class="tag">JavaScript</span><span class="tag">D3.js</span><span class="tag">Cryptography</span><span class="tag">Community Service</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">03 / PROJECTS</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="AI / ML">AI / ML</button>
+        <button class="filter-tab" data-filter="Quant &amp; Blockchain">Quant &amp; Blockchain</button>
+        <button class="filter-tab" data-filter="Networks &amp; Systems">Networks &amp; Systems</button>
+        <button class="filter-tab" data-filter="Tools &amp; Utilities">Tools &amp; Utilities</button>
+        <button class="filter-tab" data-filter="Research">Research</button>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <div class="projects-loading">
+          <i class="fa-solid fa-circle-notch fa-spin"></i> Loading projects…
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESEARCH ── -->
+  <section id="research" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">04 / RESEARCH</span>
+        <h2>Research</h2>
+      </div>
+
+      <div class="dart-feature">
+        <div class="dart-images">
+          <div class="dart-img-main">
+            <img src="assets/dtn_mesh.jpg" alt="DTN Simulator Research — The ONE Simulator">
+          </div>
+          <div class="dart-img-side">
+            <img src="assets/graph_ids.jpg" alt="MC-STGAT-IDS Graph Attention IoT Security">
+            <img src="assets/medical_vision.jpg" alt="Deep Learning Medical Computer Vision">
+          </div>
+        </div>
+        <div class="dart-content">
+          <div class="dart-meta">Undergraduate Thesis &amp; Research · East West University · <span class="accent-text">2023 – 2024</span></div>
+          <h3 class="dart-title">DTN Protocol Optimization — The ONE Simulator</h3>
+          <p>This research delves into optimizing Delay-Tolerant Networking (DTN) protocols to enhance emergency communication systems in disrupted environments, particularly natural disasters. The ONE simulator was utilized to simulate realistic scenarios where connectivity is unreliable or unavailable.</p>
+          <p>Evaluated predictive forwarding and opportunistic routing under sparse mobility models; coupled with empirical radio propagation and wireless node telemetry (HAM Radio Callsign: S21NEO). Conducted comparative analysis across Prophet, Epidemic, and Spray-and-Wait protocols.</p>
+          <div class="dart-tags">
+            <span class="tag">Java</span><span class="tag">Python</span><span class="tag">ONE Simulator</span><span class="tag">Delay-Tolerant Networking</span><span class="tag">Routing Protocols</span><span class="tag">S21NEO</span>
+          </div>
+          <div class="dart-links">
+            <a href="https://github.com/asicoltd" target="_blank" rel="noopener" class="dart-link">
+              <i class="fa-brands fa-github"></i> Research Code
+            </a>
+            <a href="../PhD_Research_Proposal_Technical_Md_Asif_Hasan.pdf" target="_blank" rel="noopener" class="dart-link">
+              <i class="fa-solid fa-file-pdf"></i> Research Proposal
+            </a>
+            <a href="../MD_ASIF_HASAN_CV.pdf" target="_blank" rel="noopener" class="dart-link">
+              <i class="fa-solid fa-download"></i> Curriculum Vitae
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="publications">
+        <h3 class="pub-heading">Publications</h3>
+        <div class="pub-list">
+          <div class="pub-item">
+            <div class="pub-year">2024</div>
+            <div class="pub-content">
+              <div class="pub-title">Ensemble Deep Learning for Enhanced Detection and Classification of Hand, Foot, and Mouth Disease</div>
+              <div class="pub-authors">Md. Asif Hasan, M. H. Azhar, M. A. Sarkar, A. H. Esha, M. A. Morshed, and A. W. Reza</div>
+              <div class="pub-venue">ICDMIS 2024 — International Conference on Data Mining and Information Security, Lecture Notes in Networks and Systems (Springer)</div>
+              <a href="https://link.springer.com/chapter/10.1007/978-981-96-6063-6_25" target="_blank" rel="noopener" class="pub-doi">
+                DOI: 10.1007/978-981-96-6063-6_25 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="pub-item">
+            <div class="pub-year">2024</div>
+            <div class="pub-content">
+              <div class="pub-title">Classification of Peptic Ulcer and Digestive Tract Disorders Using Endoscopic Images</div>
+              <div class="pub-authors">P. Islam, Md. Asif Hasan, I. H. Farabi, S. M. S. Sobhani, K. M. S. Kamal, and A. W. Reza</div>
+              <div class="pub-venue">ICDMIS 2024 — International Conference on Data Mining and Information Security, Lecture Notes in Networks and Systems (Springer)</div>
+              <a href="https://link.springer.com/chapter/10.1007/978-981-96-6066-7_32" target="_blank" rel="noopener" class="pub-doi">
+                DOI: 10.1007/978-981-96-6066-7_32 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <div class="pub-item">
+            <div class="pub-year">2024</div>
+            <div class="pub-content">
+              <div class="pub-title">Rose Disease Detection Using YOLO: A Deep Learning-Based Approach</div>
+              <div class="pub-authors">P. Islam, Z. D. Ziden, S. Abdullah, Md. Asif Hasan, M. A. Asif, M. Khan, and T. Mittra</div>
+              <div class="pub-venue">ICTCS 2024 — 9th International Conference on ICT for Competitive Strategies, Lecture Notes in Networks and Systems (Springer)</div>
+              <a href="https://link.springer.com/chapter/10.1007/978-981-96-5607-3_13" target="_blank" rel="noopener" class="pub-doi">
+                DOI: 10.1007/978-981-96-5607-3_13 <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">05 / SKILLS</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid">
+        <!-- Rendered by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RECOGNITION ── -->
+  <section id="recognition" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">06 / RECOGNITION</span>
+        <h2>Recognition</h2>
+      </div>
+
+      <div class="awards-grid">
+        <div class="award-card">
+          <div class="award-year">2023</div>
+          <div class="award-icon"><i class="fa-solid fa-broadcast-tower"></i></div>
+          <div class="award-title">Licensed Amateur Radio Operator (HAM)</div>
+          <div class="award-body">Officially licensed callsign S21NEO by Bangladesh Telecommunication Regulatory Commission (BTRC). Conducted RF antenna propagation and wireless telemetry experiments.</div>
+        </div>
+        <div class="award-card">
+          <div class="award-year">2023</div>
+          <div class="award-icon"><i class="fa-solid fa-microphone-alt"></i></div>
+          <div class="award-title">EWUDC Intra-University Debate Champion</div>
+          <div class="award-body">Champion in the EWUDC Intra-University Debate Championship (Bangla Segment, 2023). Former General Secretary &amp; Trainer, College Debating Club (2018–2019).</div>
+        </div>
+        <div class="award-card">
+          <div class="award-year">2019 – 2026</div>
+          <div class="award-icon"><i class="fa-solid fa-campground"></i></div>
+          <div class="award-title">Scouting Leadership (10+ Years)</div>
+          <div class="award-body">Active Scout Leader &amp; Senior Rover Mate, Samatat Open Scout Group. Awarded the Messenger of Peace Ring Badge by WOSM and the National Service Award.</div>
+        </div>
+        <div class="award-card">
+          <div class="award-year">2017 – 2026</div>
+          <div class="award-icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+          <div class="award-title">25+ Voluntary Blood Donations</div>
+          <div class="award-body">Completed 25+ voluntary blood donations through the Quantum Foundation. Former Treasurer (2019–2020), Leo Club of Dhaka Imperial.</div>
+        </div>
+        <div class="award-card">
+          <div class="award-year">2020 – 2024</div>
+          <div class="award-icon"><i class="fa-solid fa-running"></i></div>
+          <div class="award-title">20+ Marathons &amp; Athletic Discipline</div>
+          <div class="award-body">Completed 20+ marathons organized by Run Bangladesh (and co-organized 4 endurance events). Holds Blue Belt in Karate and Green Belt in Taekwondo.</div>
+        </div>
+        <div class="award-card">
+          <div class="award-year">2020 – 2024</div>
+          <div class="award-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="award-title">800+ Algorithmic Solves</div>
+          <div class="award-body">Solved 800+ algorithmic problems across Codeforces, HackerRank, and Beecrowd platforms; active trainer in university programming clubs.</div>
+        </div>
+      </div>
+
+      <div class="certs-section">
+        <h3 class="certs-heading">Some Moments to Life</h3>
+        <div class="certs-gallery" id="certs-gallery">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="fade-in">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">07 / CONTACT</span>
+        <h2>Get In Touch</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-intro">
+          <p>I am an AI engineer and systems researcher based in Dhaka — specializing in deep neural networks, reinforcement learning, and distributed network simulation.</p>
+          <p>If you are exploring graduate research collaboration, technical opportunities, or algorithmic systems, I'd like to hear from you.</p>
+        </div>
+        <div class="contact-items">
+          <a href="mailto:asifhasan099@gmail.com" class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-text">
+              <div class="contact-label">Email</div>
+              <div class="contact-val">asifhasan099@gmail.com</div>
+            </div>
+          </a>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div class="contact-text">
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-val"><a href="https://www.linkedin.com/in/asif-hasan-099/" target="_blank" rel="noopener">linkedin.com/in/asif-hasan-099</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-text">
+              <div class="contact-label">Location</div>
+              <div class="contact-val">Dhaka, Bangladesh</div>
+            </div>
+          </div>
+          <a href="https://github.com/asicoltd" target="_blank" rel="noopener" class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div class="contact-text">
+              <div class="contact-label">GitHub</div>
+              <div class="contact-val">github.com/asicoltd</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#" class="footer-logo" aria-label="Top">
+          <svg viewBox="0 0 560 288" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="73.6" y="144" class="rect-fill" width="86.47" height="144.12"/>
+            <rect x="177.37" y="-0.12" class="rect-fill" width="86.47" height="288.24"/>
+            <polygon class="poly-stroke" points="311.71,174.57 486.4,-0.12 364.11,-0.12 281.13,82.86 281.13,205.14"/>
+            <polygon class="poly-stroke" points="293.36,217.37 364.11,288.12 486.4,288.12 354.51,156.23"/>
+          </svg>
+        </a>
+        <div class="footer-copy">&copy; 2026 Asif Hasan · asif.info.bd</div>
+        <a href="#" class="footer-top" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── PROJECT MODAL ── -->
+  <div id="proj-modal" class="proj-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="pm-backdrop" onclick="closeProjectModal()"></div>
+    <div class="pm-panel">
+      <button class="pm-close" onclick="closeProjectModal()" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="pm-inner">
+        <div class="pm-left" style="width:100%">
+          <div class="pm-meta"></div>
+          <h2 class="pm-title"></h2>
+          <div class="pm-role"></div>
+          <div class="pm-status"></div>
+          <p class="pm-desc"></p>
+          <div class="pm-tech"></div>
+          <div class="pm-tags"></div>
+          <div class="pm-links" style="margin-top:20px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── LIGHTBOX ── -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close lightbox">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
