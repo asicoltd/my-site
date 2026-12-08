@@ -183,6 +183,33 @@
       color: #B91C1C;
     }
 
+    .qa-corner-btn {
+      position: absolute;
+      bottom: 11px;
+      right: 18px;
+      z-index: 6;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid #CBD5E1;
+      color: #0F294A;
+      cursor: pointer;
+      transition: all 150ms ease;
+    }
+    .qa-corner-btn:hover {
+      background: #0F294A;
+      border-color: #0F294A;
+      color: #FFFFFF;
+    }
+    .overview-mode .qa-corner-btn,
+    .zoomed-out .qa-corner-btn {
+      opacity: 0;
+      pointer-events: none;
+    }
+
     .slide-node:hover {
       border-color: #64748B;
       box-shadow: 0 24px 55px rgba(15, 41, 74, 0.14);
@@ -653,12 +680,21 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5 font-mono-code" style="color: #0284C7;">Gap 01 &middot; Spatial Blindness</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">Static Snapshots (L = 1)</h3>
-              <p class="text-base leading-snug mb-3" style="color: #1E293B;">
-                Isolated graph models sever multi-stage kill chains and miss evolving IoT topologies under class imbalance.
+              <p class="text-sm leading-snug mb-3" style="color: #334155;">
+                Isolated graph models sever multi-stage kill chains and miss evolving IoT topologies.
               </p>
-              <div class="text-xs font-mono-code px-2.5 py-1.5 rounded" style="background: #F1F5F9; border: 1px solid #CBD5E1; color: #0F294A;">
-                <span class="font-bold">e.g.,</span> E-GraphSAGE, Anomal-E (25.81% NF-ToN FPR)
-              </div>
+              <div class="text-xs font-bold uppercase tracking-wider font-mono-code mb-1.5" style="color: #64748B;">Affected Prior Models</div>
+              <ul class="space-y-2 m-0 p-0 list-none text-sm">
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">E-GraphSAGE</span> &mdash; Static edge snapshots only; blind to multi-step recon &rarr; pivot chains
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Anomal-E (DGI)</span> &mdash; Single-window contrast yields <span class="font-bold font-mono-code" style="color: #B91C1C;">25.81% FPR</span> on NF-ToN-IoT-v3
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Static GAT</span> &mdash; 1-hop spatial neighborhood without temporal memory
+                </li>
+              </ul>
             </div>
             <svg width="100%" height="125" viewBox="0 0 320 125" class="mt-3 rounded" style="background: #FFFFFF; border: 1px solid #E2E8F0;">
               <g class="anim-step-1">
@@ -692,12 +728,21 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5 font-mono-code" style="color: #B91C1C;">Gap 02 &middot; Temporal Dilution</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">Flood Signal Smoothing</h3>
-              <p class="text-base leading-snug mb-3" style="color: #1E293B;">
+              <p class="text-sm leading-snug mb-3" style="color: #334155;">
                 Low-pass temporal averaging in standard sequence models erases short volumetric DoS bursts.
               </p>
-              <div class="text-xs font-mono-code px-2.5 py-1.5 rounded" style="background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B;">
-                <span class="font-bold">e.g.,</span> Vanilla TFT (30.54% NF-BoT FNR), BiGRU
-              </div>
+              <div class="text-xs font-bold uppercase tracking-wider font-mono-code mb-1.5" style="color: #64748B;">Affected Prior Models</div>
+              <ul class="space-y-2 m-0 p-0 list-none text-sm">
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #FCA5A5; color: #0F294A;">
+                  <span class="font-bold font-mono-code" style="color: #991B1B;">Vanilla TFT</span> &mdash; Attention smoothing misses <span class="font-bold font-mono-code" style="color: #B91C1C;">30.54%</span> of NF-BoT-IoT-v3 floods
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">BiGRU / RNN</span> &mdash; Recurrent decay dilutes 1&ndash;2s high-rate spikes below &tau;
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Global Mean-Pool</span> &mdash; Window averaging washes out transient packet surges
+                </li>
+              </ul>
             </div>
             <svg width="100%" height="125" viewBox="0 0 320 125" class="mt-3 rounded" style="background: #FFFFFF; border: 1px solid #E2E8F0;">
               <line x1="20" y1="52" x2="300" y2="52" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 3" />
@@ -715,12 +760,21 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5 font-mono-code" style="color: #64748B;">Gap 03 &middot; XAI Illusion</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">Diffuse Attention Weights</h3>
-              <p class="text-base leading-snug mb-3" style="color: #1E293B;">
+              <p class="text-sm leading-snug mb-3" style="color: #334155;">
                 Near-uniform softmax attention (<span class="font-semibold">&approx; 2.30 nats</span>) disperses credit instead of isolating causal drivers.
               </p>
-              <div class="text-xs font-mono-code px-2.5 py-1.5 rounded" style="background: #F1F5F9; border: 1px solid #CBD5E1; color: #0F294A;">
-                <span class="font-bold">e.g.,</span> Vanilla GAT, Softmax Temporal Attn
-              </div>
+              <div class="text-xs font-bold uppercase tracking-wider font-mono-code mb-1.5" style="color: #64748B;">Affected Prior Models</div>
+              <ul class="space-y-2 m-0 p-0 list-none text-sm">
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Vanilla GAT</span> &mdash; Edge attention spreads broadly without feature-level causality
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Softmax Temporal Attn</span> &mdash; Near-uniform weights (&alpha;_t &approx; 0.10; H &approx; 2.30 nats)
+                </li>
+                <li class="px-3 py-2 rounded" style="background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F294A;">
+                  <span class="font-bold font-mono-code">Raw Attention Maps</span> &mdash; Non-axiomatic; cannot rank telemetry flow features
+                </li>
+              </ul>
             </div>
             <svg width="100%" height="125" viewBox="0 0 320 125" class="mt-3 rounded" style="background: #FFFFFF; border: 1px solid #E2E8F0;">
               <line x1="20" y1="46" x2="300" y2="46" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="4 3" />
@@ -766,7 +820,7 @@
                 <h3 class="text-xl font-bold mb-2" style="color: #0F294A;">MoCo vs. BYOL &amp; Supervised</h3>
                 <p class="text-sm m-0" style="color: #475569;">Does momentum-contrastive pretraining outperform BYOL and supervised baselines beyond seed variance?</p>
               </div>
-              <div class="mt-3 pt-2.5 text-xs font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0284C7;">
+              <div class="mt-3 pt-2.5 text-sm font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0284C7;">
                 &rarr; Tested via 3-seed &amp; random-encoder controls
               </div>
             </div>
@@ -777,7 +831,7 @@
                 <h3 class="text-xl font-bold mb-2" style="color: #0F294A;">TFT + Highway vs. Snapshots</h3>
                 <p class="text-sm m-0" style="color: #475569;">Can residual bypass conduits preserve short DoS bursts without sacrificing kill-chain memory?</p>
               </div>
-              <div class="mt-3 pt-2.5 text-xs font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #B91C1C;">
+              <div class="mt-3 pt-2.5 text-sm font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #B91C1C;">
                 &rarr; Tested on Gotham kill chains &amp; NF-BoT floods
               </div>
             </div>
@@ -788,7 +842,7 @@
                 <h3 class="text-xl font-bold mb-2" style="color: #0F294A;">Sequence Order Contribution</h3>
                 <p class="text-sm m-0" style="color: #475569;">How much accuracy comes from chronological step order versus terminal snapshot content alone?</p>
               </div>
-              <div class="mt-3 pt-2.5 text-xs font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0F294A;">
+              <div class="mt-3 pt-2.5 text-sm font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0F294A;">
                 &rarr; Tested via full vs. prefix-only permutation
               </div>
             </div>
@@ -803,7 +857,7 @@
                   Does a shared NetFlow-v3 schema enable zero-shot generalization across distinct network regimes?
                 </p>
               </div>
-              <div class="mt-3 pt-2.5 text-xs font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0F294A;">
+              <div class="mt-3 pt-2.5 text-sm font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0F294A;">
                 &rarr; Tested across all 6 directed source &rarr; target pairs
               </div>
             </div>
@@ -816,7 +870,7 @@
                   Do temporal attention weights reflect causal drivers, or must alerts be grounded via axiomatic attribution?
                 </p>
               </div>
-              <div class="mt-3 pt-2.5 text-xs font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0284C7;">
+              <div class="mt-3 pt-2.5 text-sm font-bold font-mono-code" style="border-top: 1px solid #E2E8F0; color: #0284C7;">
                 &rarr; Tested via attention entropy vs. 50-step IG Gini
               </div>
             </div>
@@ -1184,23 +1238,24 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5" style="color: #64748B;">Tier 1 &middot; Diagnostic</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">Attention Entropy</h3>
-              <p class="text-base m-0" style="color: #1E293B;">
-                Temporal dispersion across <span class="font-semibold">L = 10</span> steps.
-              </p>
+              <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #334155;">
+                <li>&bull; Tracks temporal dispersion across <span class="font-semibold">L = 10</span> steps</li>
+                <li>&bull; Flags near-uniform softmax (<span class="font-mono-code">H &approx; 2.30 nats</span>)</li>
+              </ul>
             </div>
-            <svg width="100%" height="78" viewBox="0 0 280 78" class="my-2">
-              <rect class="anim-bar-y" x="14" y="26" width="18" height="40" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 30ms;" x="39" y="25" width="18" height="41" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 60ms;" x="64" y="27" width="18" height="39" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 90ms;" x="89" y="24" width="18" height="42" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 120ms;" x="114" y="26" width="18" height="40" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 150ms;" x="139" y="25" width="18" height="41" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 180ms;" x="164" y="27" width="18" height="39" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 210ms;" x="189" y="25" width="18" height="41" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 240ms;" x="214" y="26" width="18" height="40" fill="#94A3B8" />
-              <rect class="anim-bar-y" style="animation-delay: 270ms;" x="239" y="25" width="18" height="41" fill="#94A3B8" />
-              <line x1="10" y1="25" x2="262" y2="25" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="4 3" />
-              <text x="136" y="15" text-anchor="middle" font-size="10" font-weight="700" fill="#B91C1C">L=10 Uniform &alpha;_t=0.10 (H &approx; 2.30 nats)</text>
+            <svg width="100%" height="125" viewBox="0 0 280 95" class="my-3">
+              <rect class="anim-bar-y" x="14" y="34" width="18" height="48" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 30ms;" x="39" y="33" width="18" height="49" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 60ms;" x="64" y="35" width="18" height="47" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 90ms;" x="89" y="32" width="18" height="50" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 120ms;" x="114" y="34" width="18" height="48" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 150ms;" x="139" y="33" width="18" height="49" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 180ms;" x="164" y="35" width="18" height="47" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 210ms;" x="189" y="33" width="18" height="49" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 240ms;" x="214" y="34" width="18" height="48" fill="#94A3B8" />
+              <rect class="anim-bar-y" style="animation-delay: 270ms;" x="239" y="33" width="18" height="49" fill="#94A3B8" />
+              <line x1="10" y1="33" x2="262" y2="33" stroke="#B91C1C" stroke-width="1.2" stroke-dasharray="4 3" />
+              <text x="136" y="18" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B91C1C">L=10 Uniform &alpha;_t=0.10 (H &approx; 2.30 nats)</text>
             </svg>
             <div class="pt-2.5 text-sm font-semibold" style="border-top: 1px solid #CBD5E1; color: #475569;">
               Diagnostic only (not causal).
@@ -1211,20 +1266,21 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5" style="color: #1E3A5F;">Tier 2 &middot; Modality</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">VSN Gating Scores</h3>
-              <p class="text-base m-0" style="color: #1E293B;">
-                Weights structural vs. flow embeddings.
-              </p>
+              <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #334155;">
+                <li>&bull; Weights <span class="font-mono-code">128-D</span> GAT vs. <span class="font-mono-code">28</span> structural stats</li>
+                <li>&bull; Reveals regime-specific modality reliance</li>
+              </ul>
             </div>
-            <svg width="100%" height="78" viewBox="0 0 280 78" class="my-2">
-              <rect x="8" y="10" width="94" height="24" rx="4" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.3" />
-              <text x="55" y="26" text-anchor="middle" font-size="10" font-weight="700" fill="#0F294A">128-D GAT</text>
-              <rect x="8" y="44" width="94" height="24" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3" />
-              <text x="55" y="60" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">28 Struct.</text>
-              <line class="anim-flow" x1="102" y1="22" x2="148" y2="36" stroke="#1E3A5F" stroke-width="1.8" />
-              <line class="anim-flow" x1="102" y1="56" x2="148" y2="42" stroke="#64748B" stroke-width="1.8" />
-              <rect x="148" y="20" width="122" height="38" rx="4" fill="#1E3A5F" />
-              <text x="209" y="37" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">VSN Softmax</text>
-              <text x="209" y="51" text-anchor="middle" font-size="9.5" fill="#CBD5E1">Dynamic Routing</text>
+            <svg width="100%" height="125" viewBox="0 0 280 95" class="my-3">
+              <rect x="8" y="14" width="94" height="28" rx="4" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.3" />
+              <text x="55" y="32" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F294A">128-D GAT</text>
+              <rect x="8" y="54" width="94" height="28" rx="4" fill="#FFFFFF" stroke="#64748B" stroke-width="1.3" />
+              <text x="55" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">28 Struct.</text>
+              <line class="anim-flow" x1="102" y1="28" x2="148" y2="44" stroke="#1E3A5F" stroke-width="1.8" />
+              <line class="anim-flow" x1="102" y1="68" x2="148" y2="52" stroke="#64748B" stroke-width="1.8" />
+              <rect x="148" y="25" width="122" height="45" rx="4" fill="#1E3A5F" />
+              <text x="209" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">VSN Softmax</text>
+              <text x="209" y="60" text-anchor="middle" font-size="9.5" fill="#CBD5E1">Dynamic Routing</text>
             </svg>
             <div class="pt-2.5 text-sm font-semibold" style="border-top: 1px solid #CBD5E1; color: #475569;">
               Shows modality routing per window.
@@ -1235,15 +1291,16 @@
             <div>
               <div class="text-xs font-bold uppercase tracking-widest mb-1.5" style="color: #0F294A;">Tier 3 &middot; Axiomatic</div>
               <h3 class="text-2xl font-bold mb-2" style="color: #0F294A;">Integrated Gradients</h3>
-              <p class="text-base m-0" style="color: #1E293B;">
-                50-step path integral over 17 spatial inputs.
-              </p>
+              <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #334155;">
+                <li>&bull; 50-step path integral over <span class="font-semibold">17</span> spatial inputs</li>
+                <li>&bull; Satisfies completeness &amp; sensitivity axioms</li>
+              </ul>
             </div>
-            <svg width="100%" height="78" viewBox="0 0 280 78" class="my-2">
-              <text x="12" y="24" font-size="10.5" font-weight="700" fill="#0F294A">out_mean_pkt_size</text>
-              <rect class="anim-bar-x" x="128" y="12" width="136" height="15" rx="3" fill="#0F294A" />
-              <text x="12" y="54" font-size="10.5" font-weight="700" fill="#1E3A5F">out_ack_ratio</text>
-              <rect class="anim-bar-x" style="animation-delay: 160ms;" x="128" y="42" width="62" height="15" rx="3" fill="#1E3A5F" />
+            <svg width="100%" height="125" viewBox="0 0 280 95" class="my-3">
+              <text x="8" y="30" font-size="11" font-weight="700" fill="#0F294A">out_mean_pkt_size</text>
+              <rect class="anim-bar-x" x="130" y="16" width="136" height="18" rx="3" fill="#0F294A" />
+              <text x="8" y="66" font-size="11" font-weight="700" fill="#1E3A5F">out_ack_ratio</text>
+              <rect class="anim-bar-x" style="animation-delay: 160ms;" x="130" y="52" width="66" height="18" rx="3" fill="#1E3A5F" />
             </svg>
             <div class="pt-2.5 text-sm font-semibold" style="border-top: 1px solid #CBD5E1; color: #0F294A;">
               Causal drivers for SOC triage.
@@ -1550,37 +1607,41 @@
 
           <div class="col-span-8 anim-fade-2">
             <div class="grid grid-cols-2 gap-5">
-              <div class="p-5 rounded-lg flex flex-col justify-between" style="background: #FFFFFF; border: 1.5px solid #CBD5E1; border-top: 3.5px solid #64748B;">
+              <div class="p-5 rounded-lg flex flex-col justify-between" style="background: #FFFFFF; border: 1.5px solid #CBD5E1; border-top: 3.5px solid #64748B; min-height: 310px;">
                 <div>
                   <div class="text-xs font-bold uppercase tracking-wider font-mono-code mb-1" style="color: #64748B;">Non-Contrastive</div>
-                  <h3 class="text-xl font-bold mb-2" style="color: #334155;">BYOL</h3>
-                  <p class="text-sm m-0" style="color: #475569;">
-                    Positive pairs only &middot; Stable rank <span class="font-mono-code">1.71&ndash;2.14</span> &middot; Fine-tuned Gotham: <span class="font-mono-code font-semibold">0.5995</span>.
-                  </p>
+                  <h3 class="text-xl font-bold mb-2.5" style="color: #334155;">BYOL</h3>
+                  <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #475569;">
+                    <li>&bull; Positive pairs only (no negative queue)</li>
+                    <li>&bull; Stable rank: <span class="font-mono-code font-semibold">1.71&ndash;2.14 / 128</span></li>
+                    <li>&bull; Fine-tuned Gotham: <span class="font-mono-code font-semibold">0.5995</span> (vs. 0.4930)</li>
+                  </ul>
                 </div>
-                <svg width="100%" height="104" viewBox="0 0 340 104" class="mt-4 rounded" style="background: #F8FAFC; border: 1px solid #E2E8F0;">
-                  <text x="14" y="20" font-size="11" font-weight="700" fill="#475569">BYOL: Low Stable Rank (1.74)</text>
-                  <circle cx="95" cy="62" r="26" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.4" />
-                  <text x="95" y="66" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Benign</text>
-                  <circle class="anim-collapse" cx="155" cy="52" r="8" fill="#B91C1C" />
-                  <text x="235" y="62" text-anchor="middle" font-size="10.5" fill="#B91C1C">0.6021 Ens. F1</text>
+                <svg width="100%" height="125" viewBox="0 0 340 110" class="mt-4 rounded" style="background: #F8FAFC; border: 1px solid #E2E8F0;">
+                  <text x="14" y="22" font-size="11.5" font-weight="700" fill="#475569">BYOL: Low Stable Rank (1.74)</text>
+                  <circle cx="95" cy="66" r="26" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.4" />
+                  <text x="95" y="70" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Benign</text>
+                  <circle class="anim-collapse" cx="155" cy="56" r="8" fill="#B91C1C" />
+                  <text x="235" y="66" text-anchor="middle" font-size="11" font-weight="600" fill="#B91C1C">0.6021 Ens. F1</text>
                 </svg>
               </div>
 
-              <div class="p-5 rounded-lg flex flex-col justify-between" style="background: #FFFFFF; border: 1.5px solid #0284C7; border-top: 3.5px solid #0F294A;">
+              <div class="p-5 rounded-lg flex flex-col justify-between" style="background: #FFFFFF; border: 1.5px solid #0284C7; border-top: 3.5px solid #0F294A; min-height: 310px;">
                 <div>
                   <div class="text-xs font-bold uppercase tracking-wider font-mono-code mb-1" style="color: #0284C7;">Contrastive (K = 4,096)</div>
-                  <h3 class="text-xl font-bold mb-2" style="color: #0F294A;">MoCo v2</h3>
-                  <p class="text-sm m-0" style="color: #0F294A;">
-                    4,096 negatives &middot; Stable rank <span class="font-mono-code">1.30&ndash;2.78</span> &middot; Frozen + TFT: <span class="font-mono-code font-semibold">0.6444</span> (+7.0%).
-                  </p>
+                  <h3 class="text-xl font-bold mb-2.5" style="color: #0F294A;">MoCo v2</h3>
+                  <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #0F294A;">
+                    <li>&bull; Queue of <span class="font-mono-code font-semibold">4,096</span> momentum negatives</li>
+                    <li>&bull; Stable rank: <span class="font-mono-code font-semibold">1.30&ndash;2.78 / 128</span></li>
+                    <li>&bull; Frozen + TFT: <span class="font-mono-code font-semibold">0.6444</span> ens. (<span class="font-semibold">+7.0%</span>)</li>
+                  </ul>
                 </div>
-                <svg width="100%" height="104" viewBox="0 0 340 104" class="mt-4 rounded" style="background: #EFF6FF; border: 1px solid #CBD5E1;">
-                  <text x="14" y="20" font-size="11" font-weight="700" fill="#0F294A">MoCo v2: Frozen + TFT (0.6444)</text>
-                  <circle cx="88" cy="62" r="24" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4" />
-                  <text x="88" y="66" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Benign</text>
-                  <circle class="anim-repel" cx="215" cy="64" r="9" fill="#0F294A" />
-                  <text x="268" y="66" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F294A">+7.0% Rel.</text>
+                <svg width="100%" height="125" viewBox="0 0 340 110" class="mt-4 rounded" style="background: #EFF6FF; border: 1px solid #CBD5E1;">
+                  <text x="14" y="22" font-size="11.5" font-weight="700" fill="#0F294A">MoCo v2: Frozen + TFT (0.6444)</text>
+                  <circle cx="88" cy="66" r="24" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4" />
+                  <text x="88" y="70" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Benign</text>
+                  <circle class="anim-repel" cx="215" cy="68" r="9" fill="#0F294A" />
+                  <text x="268" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#0F294A">+7.0% Rel.</text>
                 </svg>
               </div>
             </div>
@@ -1755,7 +1816,7 @@
               </div>
               <div class="pt-3" style="border-top: 1px solid #E2E8F0;">
                 <div class="text-lg font-bold font-mono-code" style="color: #0284C7;">7.31% NF-ToN FPR</div>
-                <div class="text-xs font-mono-code mt-0.5" style="color: #64748B;">-71.7% false alarms vs. Anomal-E</div>
+                <div class="text-sm font-mono-code mt-0.5" style="color: #475569;">-71.7% false alarms vs. Anomal-E</div>
               </div>
             </div>
 
@@ -1768,7 +1829,7 @@
               </div>
               <div class="pt-3" style="border-top: 1px solid #E2E8F0;">
                 <div class="text-lg font-bold font-mono-code" style="color: #0F294A;">4 Residual Conduits</div>
-                <div class="text-xs font-mono-code mt-0.5" style="color: #64748B;">Preserves burst intensity into readout</div>
+                <div class="text-sm font-mono-code mt-0.5" style="color: #475569;">Preserves burst intensity into readout</div>
               </div>
             </div>
 
@@ -1781,7 +1842,7 @@
               </div>
               <div class="pt-3" style="border-top: 1px solid #E2E8F0;">
                 <div class="text-lg font-bold font-mono-code" style="color: #0284C7;">G = 0.81 &ndash; 0.89</div>
-                <div class="text-xs font-mono-code mt-0.5" style="color: #64748B;">Sparse Integrated Gradients fidelity</div>
+                <div class="text-sm font-mono-code mt-0.5" style="color: #475569;">Sparse Integrated Gradients fidelity</div>
               </div>
             </div>
           </div>
@@ -2100,6 +2161,18 @@
             navigateToNode(i);
           }
         });
+        if (i !== 17) {
+          const qaBtn = document.createElement('button');
+          qaBtn.type = 'button';
+          qaBtn.className = 'qa-corner-btn';
+          qaBtn.title = 'Skip to Q&A Directory (Node 17)';
+          qaBtn.textContent = 'Q&A \u2197';
+          qaBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navigateToNode(17);
+          });
+          el.appendChild(qaBtn);
+        }
       }
 
       // Build sequential directed edges (1->2->...->17)
@@ -2168,6 +2241,11 @@
       pulseEl.setAttribute('opacity', '0');
       toastEl.classList.remove('visible');
       viewport.classList.remove('zoomed-out');
+      document.querySelectorAll('.slide-node').forEach((n) => {
+        n.style.transform = '';
+        n.style.opacity = '';
+        n.style.transition = '';
+      });
       isAnimating = false;
     }
 
@@ -2247,6 +2325,54 @@
         currentNode = nextId;
         updateActiveNodeUI(nextId);
         applyCamera(destCx, destCy, fullScale, prevId === nextId ? 280 : 480);
+        return;
+      }
+
+      // Cluster grouping: fast 3D slide-flip within the same chapter; graph travel across chapters
+      const getSlideCluster = (id) => {
+        if (id >= 2 && id <= 3) return 1;
+        if (id >= 4 && id <= 8) return 2;
+        if (id >= 9 && id <= 14) return 3;
+        if (id >= 15 && id <= 18) return 4;
+        return 0;
+      };
+      const prevCluster = getSlideCluster(prevId);
+      if (prevCluster > 0 && prevCluster === getSlideCluster(nextId)) {
+        isAnimating = true;
+        const forward = nextId > prevId;
+        const prevEl = document.getElementById(`node-${prevId}`);
+        const nextEl = document.getElementById(`node-${nextId}`);
+
+        prevEl.style.transition = 'transform 220ms ease-in, opacity 200ms ease-in';
+        prevEl.style.transform = `perspective(1800px) rotateY(${forward ? -88 : 88}deg)`;
+        prevEl.style.opacity = '0';
+
+        currentNode = nextId;
+        const tFlip1 = setTimeout(() => {
+          prevEl.style.transition = '';
+          prevEl.style.transform = '';
+          prevEl.style.opacity = '';
+
+          updateActiveNodeUI(nextId);
+          nextEl.style.transition = 'none';
+          nextEl.style.transform = `perspective(1800px) rotateY(${forward ? 88 : -88}deg)`;
+          nextEl.style.opacity = '0';
+          applyCamera(destCx, destCy, fullScale, 0);
+          void nextEl.offsetWidth;
+
+          nextEl.style.transition = 'transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease-out';
+          nextEl.style.transform = 'perspective(1800px) rotateY(0deg)';
+          nextEl.style.opacity = '1';
+        }, 220);
+
+        const tFlip2 = setTimeout(() => {
+          nextEl.style.transition = '';
+          nextEl.style.transform = '';
+          nextEl.style.opacity = '';
+          isAnimating = false;
+        }, 500);
+
+        animationTimers.push(tFlip1, tFlip2);
         return;
       }
 
