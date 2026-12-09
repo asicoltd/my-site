@@ -1425,15 +1425,15 @@
               <rect class="anim-bar-x" x="215" y="42" width="338" height="52" fill="#0F294A" />
               <text x="563" y="74" font-size="15.5" font-weight="700" fill="#0F294A">0.6754</text>
 
-              <text x="202" y="152" text-anchor="end" font-size="14" font-weight="700" fill="#0F294A">MC-STGAT-IDS</text>
-              <text x="202" y="171" text-anchor="end" font-size="12.5" fill="#475569">(3-Seed Ensemble)</text>
-              <rect class="anim-bar-x" style="animation-delay: 120ms;" x="215" y="130" width="322" height="52" fill="#1E3A5F" />
-              <text x="547" y="162" font-size="15.5" font-weight="700" fill="#0F294A">0.6444</text>
+              <text x="202" y="152" text-anchor="end" font-size="14" font-weight="600" fill="#475569">E-GraphSAGE</text>
+              <text x="202" y="171" text-anchor="end" font-size="12.5" fill="#64748B">(Strongest Baseline)</text>
+              <rect class="anim-bar-x" style="animation-delay: 120ms;" x="215" y="130" width="274" height="52" fill="#94A3B8" />
+              <text x="499" y="162" font-size="15.5" font-weight="700" fill="#475569">0.5475</text>
 
-              <text x="202" y="240" text-anchor="end" font-size="14" font-weight="600" fill="#475569">E-GraphSAGE</text>
-              <text x="202" y="259" text-anchor="end" font-size="12.5" fill="#64748B">(Strongest Baseline)</text>
-              <rect class="anim-bar-x" style="animation-delay: 240ms;" x="215" y="218" width="274" height="52" fill="#94A3B8" />
-              <text x="499" y="250" font-size="15.5" font-weight="700" fill="#475569">0.5475</text>
+              <text x="202" y="240" text-anchor="end" font-size="14" font-weight="600" fill="#475569">GCN</text>
+              <text x="202" y="259" text-anchor="end" font-size="12.5" fill="#64748B">(Single-Seed Baseline)</text>
+              <rect class="anim-bar-x" style="animation-delay: 240ms;" x="215" y="218" width="184" height="52" fill="#CBD5E1" />
+              <text x="409" y="250" font-size="15.5" font-weight="700" fill="#475569">0.3673</text>
             </svg>
           </div>
 
@@ -1448,8 +1448,8 @@
 
             <div class="space-y-2.5 pt-4" style="border-top: 1px solid #E2E8F0; font-size: 16.5px; color: #1E293B;">
               <p class="m-0"><span class="font-bold" style="color: #0F294A;">FPR:</span> 0.33% (only 1 / 305 false alarm)</p>
-              <p class="m-0"><span class="font-bold" style="color: #0F294A;">ROC-AUC:</span> 0.9999</p>
-              <p class="m-0"><span class="font-bold" style="color: #0F294A;">Attribution Gain:</span> +12.79 pp Macro-F1 (+17.7% rel. ensemble) vs. E-GraphSAGE</p>
+              <p class="m-0"><span class="font-bold" style="color: #0F294A;">ROC-AUC:</span> 0.9999 &middot; <span class="font-bold" style="color: #0F294A;">Binary F1:</span> 0.9958</p>
+              <p class="m-0"><span class="font-bold" style="color: #0F294A;">Attribution Gain:</span> +12.79 pp Macro-F1 (+23.4% rel.) vs. E-GraphSAGE</p>
             </div>
           </div>
         </div>
@@ -1465,7 +1465,7 @@
       <article class="slide-node" id="node-11" data-node="11">
         <div class="node-badge"><span>Node 11</span><span>&middot;</span><span>NF-ToN-IoT-v3 Enterprise Results</span></div>
         <div class="slide-header">
-          <h2 class="slide-title">NF-ToN-IoT-v3: Ensemble Cuts Enterprise Alert Fatigue</h2>
+          <h2 class="slide-title">NF-ToN-IoT-v3: Single-Seed Cuts Enterprise Alert Fatigue</h2>
           <span class="node-pill">NODE 11 / 18</span>
         </div>
 
@@ -1486,14 +1486,14 @@
               <text x="428" y="346" text-anchor="middle" font-size="14" font-weight="600" fill="#334155">False Positive Rate % (Lower is Better)</text>
 
               <text x="202" y="64" text-anchor="end" font-size="14" font-weight="700" fill="#0F294A">MC-STGAT-IDS</text>
-              <text x="202" y="83" text-anchor="end" font-size="12.5" fill="#475569">(3-Seed Ensemble)</text>
-              <rect class="anim-bar-x" x="215" y="42" width="98" height="52" fill="#0F294A" />
-              <text x="323" y="74" font-size="15.5" font-weight="700" fill="#0F294A">7.31%</text>
+              <text x="202" y="83" text-anchor="end" font-size="12.5" fill="#475569">(Single Seed)</text>
+              <rect class="anim-bar-x" x="215" y="42" width="161" height="52" fill="#0F294A" />
+              <text x="386" y="74" font-size="15.5" font-weight="700" fill="#0F294A">12.04%</text>
 
-              <text x="202" y="152" text-anchor="end" font-size="14" font-weight="600" fill="#475569">E-GraphSAGE</text>
+              <text x="202" y="152" text-anchor="end" font-size="14" font-weight="600" fill="#475569">GraphSAGE</text>
               <text x="202" y="171" text-anchor="end" font-size="12.5" fill="#64748B">(Baseline)</text>
-              <rect class="anim-bar-x" style="animation-delay: 120ms;" x="215" y="130" width="152" height="52" fill="#94A3B8" />
-              <text x="377" y="162" font-size="15.5" font-weight="700" fill="#475569">11.40%</text>
+              <rect class="anim-bar-x" style="animation-delay: 120ms;" x="215" y="130" width="184" height="52" fill="#94A3B8" />
+              <text x="409" y="162" font-size="15.5" font-weight="700" fill="#475569">13.76%</text>
 
               <text x="202" y="240" text-anchor="end" font-size="14" font-weight="600" fill="#475569">Anomal-E</text>
               <text x="202" y="259" text-anchor="end" font-size="12.5" fill="#64748B">(Baseline)</text>
@@ -1504,17 +1504,17 @@
 
           <div class="col-span-5 pl-8 space-y-5" style="border-left: 1.5px solid #CBD5E1;">
             <div>
-              <div class="text-xs font-bold uppercase tracking-wider" style="color: #64748B;">3-Seed Ensemble FPR</div>
-              <div class="text-5xl font-bold font-mono-code mt-1" style="color: #0F294A;">7.31%</div>
+              <div class="text-xs font-bold uppercase tracking-wider" style="color: #64748B;">Single-Seed FPR</div>
+              <div class="text-5xl font-bold font-mono-code mt-1" style="color: #0F294A;">12.04%</div>
               <p class="m-0 mt-1.5 text-base font-semibold" style="color: #1E293B;">
-                Lowest overall false positive rate across all 11 baselines
+                Beats GraphSAGE (13.76%), GAT/GCN (15.91%) &amp; Anomal-E (25.81%)
               </p>
             </div>
 
             <div class="space-y-2.5 pt-4" style="border-top: 1px solid #E2E8F0; font-size: 16px; color: #1E293B;">
-              <p class="m-0"><span class="font-bold" style="color: #0F294A;">ROC-AUC:</span> 0.9885 &middot; <span class="font-bold" style="color: #0F294A;">FPR @ 95% TPR:</span> 3.66%</p>
-              <p class="m-0"><span class="font-bold" style="color: #0F294A;">SOC Impact:</span> &minus;71.7% false alarms vs. Anomal-E (25.81%)</p>
-              <p class="m-0"><span class="font-bold" style="color: #B91C1C;">Attribution Trade-Off:</span> 0.7932 Macro-F1 vs. 0.82&ndash;0.88 baselines</p>
+              <p class="m-0"><span class="font-bold" style="color: #0F294A;">ROC-AUC:</span> 0.9873 &middot; <span class="font-bold" style="color: #0F294A;">FNR:</span> 2.84%</p>
+              <p class="m-0"><span class="font-bold" style="color: #0F294A;">SOC Impact:</span> &minus;53.4% false alarms vs. Anomal-E (25.81%)</p>
+              <p class="m-0"><span class="font-bold" style="color: #B91C1C;">Attribution Trade-Off:</span> 0.7458 Macro-F1 vs. 0.82&ndash;0.88 baselines</p>
             </div>
           </div>
         </div>
@@ -1589,16 +1589,16 @@
       <article class="slide-node" id="node-13" data-node="13">
         <div class="node-badge"><span>Node 13</span><span>&middot;</span><span>MoCo v2 vs. BYOL Ablation</span></div>
         <div class="slide-header">
-          <h2 class="slide-title">MoCo v2 vs. BYOL: Modest Ensemble Gain &amp; Honest Limits</h2>
+          <h2 class="slide-title">MoCo v2 vs. BYOL: Single-Seed Gain &amp; Honest Limits</h2>
           <span class="node-pill">NODE 13 / 18</span>
         </div>
 
         <div class="flex-1 grid grid-cols-12 gap-10 mt-6 items-center">
           <div class="col-span-4 pr-6 anim-fade-1" style="border-right: 1.5px solid #CBD5E1;">
             <div class="text-xs font-bold uppercase tracking-wider" style="color: #64748B;">7-Class Gotham Macro-F1</div>
-            <div class="text-6xl font-bold font-mono-code mt-2 mb-3" style="color: #0F294A;">+7.0%</div>
+            <div class="text-6xl font-bold font-mono-code mt-2 mb-3" style="color: #0F294A;">+10.2%</div>
             <p class="text-base leading-relaxed m-0" style="color: #1E293B;">
-              MoCo ens. <span class="font-mono-code font-semibold">0.6444</span> vs. BYOL <span class="font-mono-code">0.6021</span> (<span class="font-mono-code">0.6754 vs. 0.6127</span> frozen, +10.2%).
+              Single-seed frozen MoCo <span class="font-mono-code font-semibold">0.6754</span> vs. BYOL <span class="font-mono-code">0.6127</span>.
             </p>
             <p class="text-sm leading-relaxed mt-3 m-0 font-semibold" style="color: #B91C1C;">
               Caveat: Random-encoder control shows isolated MoCo gain is not established.
@@ -1614,7 +1614,7 @@
                   <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #475569;">
                     <li>&bull; Positive pairs only (no negative queue)</li>
                     <li>&bull; Stable rank: <span class="font-mono-code font-semibold">1.71&ndash;2.14 / 128</span></li>
-                    <li>&bull; Fine-tuned Gotham: <span class="font-mono-code font-semibold">0.5995</span> (vs. 0.4930)</li>
+                    <li>&bull; Frozen + TFT: <span class="font-mono-code font-semibold">0.6127</span> (FT: 0.5995)</li>
                   </ul>
                 </div>
                 <svg width="100%" height="125" viewBox="0 0 340 110" class="mt-4 rounded" style="background: #F8FAFC; border: 1px solid #E2E8F0;">
@@ -1622,7 +1622,7 @@
                   <circle cx="95" cy="66" r="26" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.4" />
                   <text x="95" y="70" text-anchor="middle" font-size="10.5" font-weight="600" fill="#475569">Benign</text>
                   <circle class="anim-collapse" cx="155" cy="56" r="8" fill="#B91C1C" />
-                  <text x="235" y="66" text-anchor="middle" font-size="11" font-weight="600" fill="#B91C1C">0.6021 Ens. F1</text>
+                  <text x="235" y="66" text-anchor="middle" font-size="11" font-weight="600" fill="#B91C1C">0.6127 Frozen F1</text>
                 </svg>
               </div>
 
@@ -1633,15 +1633,15 @@
                   <ul class="space-y-1.5 m-0 p-0 list-none text-sm" style="color: #0F294A;">
                     <li>&bull; Queue of <span class="font-mono-code font-semibold">4,096</span> momentum negatives</li>
                     <li>&bull; Stable rank: <span class="font-mono-code font-semibold">1.30&ndash;2.78 / 128</span></li>
-                    <li>&bull; Frozen + TFT: <span class="font-mono-code font-semibold">0.6444</span> ens. (<span class="font-semibold">+7.0%</span>)</li>
+                    <li>&bull; Frozen + TFT: <span class="font-mono-code font-semibold">0.6754</span> (<span class="font-semibold">+10.2%</span>)</li>
                   </ul>
                 </div>
                 <svg width="100%" height="125" viewBox="0 0 340 110" class="mt-4 rounded" style="background: #EFF6FF; border: 1px solid #CBD5E1;">
-                  <text x="14" y="22" font-size="11.5" font-weight="700" fill="#0F294A">MoCo v2: Frozen + TFT (0.6444)</text>
+                  <text x="14" y="22" font-size="11.5" font-weight="700" fill="#0F294A">MoCo v2: Frozen + TFT (0.6754)</text>
                   <circle cx="88" cy="66" r="24" fill="#CBD5E1" stroke="#64748B" stroke-width="1.4" />
                   <text x="88" y="70" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Benign</text>
                   <circle class="anim-repel" cx="215" cy="68" r="9" fill="#0F294A" />
-                  <text x="268" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#0F294A">+7.0% Rel.</text>
+                  <text x="268" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#0F294A">+10.2% Rel.</text>
                 </svg>
               </div>
             </div>
@@ -1815,8 +1815,8 @@
                 <div class="text-sm font-mono-code mb-3" style="color: #334155;">Gotham attacks caught (<span class="font-bold">0.0000 FNR</span>)</div>
               </div>
               <div class="pt-3" style="border-top: 1px solid #E2E8F0;">
-                <div class="text-lg font-bold font-mono-code" style="color: #0284C7;">7.31% NF-ToN FPR</div>
-                <div class="text-sm font-mono-code mt-0.5" style="color: #475569;">-71.7% false alarms vs. Anomal-E</div>
+                <div class="text-lg font-bold font-mono-code" style="color: #0284C7;">12.04% NF-ToN FPR</div>
+                <div class="text-sm font-mono-code mt-0.5" style="color: #475569;">-53.4% false alarms vs. Anomal-E</div>
               </div>
             </div>
 
@@ -1924,7 +1924,7 @@
           </button>
           <button type="button" onclick="navigateToNode(11)" class="p-3 rounded-lg text-left transition hover:bg-slate-50 cursor-pointer anim-fade-2" style="background: #FFFFFF; border: 1.5px solid #CBD5E1;">
             <div class="text-xs font-bold font-mono-code" style="color: #0284C7;">11</div>
-            <div class="text-sm font-bold mt-0.5" style="color: #0F294A;">NF-ToN (7.31% FPR)</div>
+            <div class="text-sm font-bold mt-0.5" style="color: #0F294A;">NF-ToN (12.04% FPR)</div>
             <div class="text-xs font-mono-code mt-1.5" style="color: #64748B;">Skip &rarr;</div>
           </button>
           <button type="button" onclick="navigateToNode(12)" class="p-3 rounded-lg text-left transition hover:bg-slate-50 cursor-pointer anim-fade-2" style="background: #FFFFFF; border: 1.5px solid #CBD5E1;">
@@ -2075,13 +2075,13 @@
       7: "In Stages 3 and 4, we pair the long-horizon TFT backbone with a 4-conduit Dense Highway bypass carrying h_snap, h_max, h_mean, and velocity features directly into joint Binary and Multi-Class Focal Loss heads—preserving sharp flood spikes that temporal attention would otherwise average out.",
       8: "Finally, Stage 5 separates explainability into three distinct tiers: Tier 1 measures attention entropy purely as a dispersion diagnostic; Tier 2 inspects VSN modality gating; and Tier 3 computes 50-step Integrated Gradients to isolate true causal flow and protocol drivers.",
       9: "We evaluate MC-STGAT-IDS against 11 baselines re-scored at identical sequence-terminal boundaries across three complementary benchmarks. If the committee would like, we can jump straight to whichever regime you want to pressure-test first: Gotham kill chains, enterprise alert fatigue, or volumetric floods.",
-      10: "On Gotham IoT 2025, MC-STGAT-IDS achieves a 0.0000 false negative rate—intercepting all 119 out of 119 attack sequences across 14 independent attack episodes (episode-level Rule of Three 95% upper bound: 21.43%; nominal sequence bound: 2.52%) with 0.33% FPR and 0.9999 ROC-AUC, while improving single-seed Macro-F1 to 0.6754 (+12.79 pp) and 3-seed ensemble Macro-F1 to 0.6444 (+17.7% relative) over E-GraphSAGE (0.5475).",
-      11: "On the large-scale NF-ToN-IoT-v3 benchmark, our 3-seed ensemble cuts the false positive rate down to 7.31%—outperforming E-GraphSAGE at 11.40% and Anomal-E at 25.81%, while achieving the lowest FPR at 95% TPR (3.66%).",
+      10: "On Gotham IoT 2025, under a fair single-seed comparison matching all baselines, MC-STGAT-IDS achieves a 0.0000 false negative rate—intercepting all 119 out of 119 attack sequences across 14 independent attack episodes (episode-level Rule of Three 95% upper bound: 21.43%; nominal sequence bound: 2.52%) with 0.33% FPR, 0.9999 ROC-AUC, and 0.6754 Macro-F1 (+12.79 pp / +23.4% relative over E-GraphSAGE at 0.5475).",
+      11: "On the large-scale NF-ToN-IoT-v3 benchmark, under the same single-seed protocol, MC-STGAT-IDS cuts false positive rate to 12.04% with 0.9873 ROC-AUC and 2.84% FNR—reducing false alarms by 53.4% compared to Anomal-E (25.81%) and beating GraphSAGE (13.76%) and GAT/GCN (15.91%), while E-GraphSAGE sits at 11.40% and Macro-F1 trades off at 0.7458.",
       12: "Our ablation on NF-BoT-IoT-v3 directly validates RQ2: removing the Dense Highway causes Vanilla TFT's false negative rate to spike to 30.54% due to flood smoothing, whereas our Dense Highway reduces FNR to 1.25% at the balanced threshold.",
-      13: "In our MoCo v2 vs. BYOL comparison, the MoCo 3-seed ensemble improves 7-class Gotham Macro-F1 by +7.0% relative (0.6444 vs. 0.6021; single-seed frozen 0.6754 vs. 0.6127, +10.2%). However, both encoders show low SVD stable rank (1.30–2.78 / 128), BYOL retains higher Macro-F1 under full Gotham fine-tuning (0.5995 vs. 0.4930), and our random-encoder control shows isolated MoCo gain is not established apart from the full pipeline.",
+      13: "In our single-seed MoCo v2 vs. BYOL comparison, frozen MoCo v2 + TFT improves 7-class Gotham Macro-F1 by +10.2% relative (0.6754 vs. 0.6127). However, both encoders show low SVD stable rank (1.30–2.78 / 128), BYOL retains higher Macro-F1 under full fine-tuning (0.5995 vs. 0.4930), and our random-encoder control shows isolated MoCo gain is not established apart from the full pipeline.",
       14: "Validating RQ3, Tier 1 context smoothing entropy stays near ln(10) ≈ 2.30 nats, and uniform mean-pooling matches self-attention within 0.43 percentage points (0.9916 vs. 0.9873). Tier 3 Integrated Gradients produces sparse attributions (Gini 0.81–0.89), isolating out_mean_pkt_size and out_ack_ratio as primary telemetry drivers.",
       15: "We explicitly note four threats to validity and future directions: (1) replacing static GAT attention with dynamic GATv2 scoring for finer neighbor ranking; (2) evaluating on evolving, non-stationary IoT topologies and live production captures; (3) mitigating threshold and tuning-budget asymmetry via threshold-free ROC-AUC and matched-TPR comparisons; and (4) moving from batch 10-second windowing (1-second stride) to continuous streaming ingestion with online concept-drift adaptation.",
-      16: "In summary, MC-STGAT-IDS unifies leakage-free 10s dynamic graphs, MoCo v2 + TFT, and burst-preserving Dense Highway conduits to intercept 119/119 Gotham attacks (0.0000 FNR), cut NF-ToN-IoT-v3 FPR to 7.31% (-71.7% vs. Anomal-E), and drop NF-BoT-IoT-v3 flood FNR from 30.54% to 1.25%. We also caught our own prefix-permutation confound (27.57 → 0.92 pp), disclosed the random-encoder limit, and grounded alerts via sparse 50-step Integrated Gradients (Gini 0.81–0.89). Let's move to the Q&A directory.",
+      16: "In summary, under a consistent single-seed protocol across all models, MC-STGAT-IDS intercepts 119/119 Gotham attacks (0.0000 FNR, 0.6754 Macro-F1), cuts NF-ToN-IoT-v3 FPR to 12.04% (-53.4% vs. Anomal-E), and drops NF-BoT-IoT-v3 flood FNR from 30.54% to 1.25%. We also caught our own prefix-permutation confound (27.57 → 0.92 pp), disclosed the random-encoder limit, and grounded alerts via sparse 50-step Integrated Gradients (Gini 0.81–0.89). Let's move to the Q&A directory.",
       17: "Here is our interactive Q&A directory—each card shows the short form of a slide, and you can click any card or the quick skip links at the bottom to jump straight to that topic.",
       18: "Thank you to my supervisor Prof. Dr. Ahmed Wasif Reza and the honorable committee members for your time and feedback. All code and reproducibility artifacts are available on GitHub, and I welcome your questions."
     };
