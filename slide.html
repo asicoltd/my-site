@@ -478,11 +478,24 @@
       animation: repelOut 3s ease-in-out infinite alternate;
     }
 
-    /* Hide control bar in fullscreen */
+    /* Hide control bar & mouse cursor completely in fullscreen */
     :fullscreen #hud-bar,
     :-webkit-full-screen #hud-bar,
     body.is-fullscreen #hud-bar {
       display: none !important;
+    }
+
+    :fullscreen,
+    :fullscreen *,
+    :-webkit-full-screen,
+    :-webkit-full-screen *,
+    body.is-fullscreen,
+    body.is-fullscreen *,
+    html.cursor-hidden,
+    html.cursor-hidden *,
+    body.cursor-hidden,
+    body.cursor-hidden * {
+      cursor: none !important;
     }
 
     /* Print / PDF Export Support */
@@ -2476,10 +2489,20 @@
       btn.classList.toggle('active-toggle', drawer.classList.contains('open'));
     }
 
+    function setCursorHidden(hide) {
+      document.body.classList.toggle('cursor-hidden', hide);
+      document.documentElement.classList.toggle('cursor-hidden', hide);
+      const val = hide ? 'none' : '';
+      document.documentElement.style.cursor = val;
+      document.body.style.cursor = val;
+      viewport.style.cursor = val;
+    }
+
     function syncFullscreenState() {
       const isFs = !!document.fullscreenElement || !!document.webkitFullscreenElement ||
         (window.innerHeight >= screen.height - 2 && window.innerWidth >= screen.width - 2);
       document.body.classList.toggle('is-fullscreen', isFs);
+      setCursorHidden(isFs);
     }
 
     function toggleFullscreen() {
@@ -2492,6 +2515,7 @@
 
     document.addEventListener('fullscreenchange', syncFullscreenState);
     document.addEventListener('webkitfullscreenchange', syncFullscreenState);
+    window.addEventListener('resize', syncFullscreenState);
 
     // Free Panning & Mouse-Wheel Zoom when exploring the spatial graph canvas
     viewport.addEventListener('mousedown', (e) => {
@@ -2560,6 +2584,13 @@
         toggleOverview();
       } else if (e.key.toLowerCase() === 'n') {
         toggleNotes();
+      } else if (e.key === 'Enter') {
+        if (e.target && e.target.closest('a')) return;
+        e.preventDefault();
+        if (document.activeElement && document.activeElement.tagName === 'BUTTON') {
+          document.activeElement.blur();
+        }
+        toggleFullscreen();
       } else if (e.key.toLowerCase() === 'f') {
         toggleFullscreen();
       } else if (e.key.toLowerCase() === 't') {
